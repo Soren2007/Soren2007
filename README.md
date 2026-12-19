@@ -107,9 +107,6 @@ An Android VPN application with over one million downloads on Google Play.
   <a href="https://www.threads.net/@sorenshamlou" target="_blank">
     <img src="https://img.shields.io/badge/Threads-Follow-000000?style=for-the-badge&logo=threads&logoColor=white"/>
   </a>
-  <a href="https://t.me/NullXMeta/" target="_blank">
-    <img src="https://img.shields.io/badge/Telegram-NULL%20X%20META-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/>
-  </a>
   <a href="https://t.me/SORENSHAMLOU/" target="_blank">
     <img src="https://img.shields.io/badge/Telegram-SORENSHAMLOU-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/>
   </a>
